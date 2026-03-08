@@ -1,0 +1,22 @@
+# Student Grade Management System (Java)
+
+## Description
+This is a simple Java program that takes a student's name and marks in three subjects as input. The program calculates the average marks and assigns a grade (A, B, C, or Fail) based on the average score.
+
+## Features
+- Input student name
+- Input marks for 3 subjects
+- Calculate average marks
+- Assign grade based on average
+- Display student report
+
+## Technologies Used
+- Java
+- Scanner Class
+- Conditional Statements (if-else)
+
+## How to Run
+1. Open the program in any Java IDE (VS Code / Eclipse / IntelliJ).
+2. Compile the program:
+
+https://www.linkedin.com/posts/t-shailaja-0ab4b82a1_student-java-corejava-activity-7426622300546056192-5WCs?utm_source=share&utm_medium=member_android&rcm=ACoAAEjd8YMBAweTeRnsHOb1dZvGyiEylTjSaeE
